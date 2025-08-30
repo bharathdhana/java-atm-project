@@ -1,0 +1,115 @@
+Java Class:
+
+Class is a blueprint of an Object.(Logical Entity)
+Object is an instance of the Class.(Physical Entity)
+
+Two Specifications:
+1.Attribute: Property of the Class.
+2.Behavior: Method/Actions of the Class.
+
+For Example:
+Student as Class
+    Attributes:
+        - name: String
+        - age: int
+        - department: String
+    Behavior:
+        - setName(name: String)
+        - getName(): String
+        - setAge(age: int)
+        - getAge(): int
+        - setDepartment(department: String)
+        - getDepartment(): String
+
+Access Modifiers:
+    - private: Accessible only within the same class.
+    - public: Accessible from any other class.
+    - protected: Accessible within the same package and subclasses.
+    - (default) (no modifier): Accessible only within the same package.
+
+
+Access Levels:
+| Access Modifier | Class | Package | Subclass | World |
+| --------------- | ----- | ------- | -------- | ----- |
+| **public**      | Y     | Y       | Y        | Y     |
+| **protected**   | Y     | Y       | Y        | N     |
+| **private**     | Y     | N       | N        | N     |
+| *(no modifier)* | Y     | Y       | N        | N     |
+
+Note:
+Class can be imported on another class, when the class is public.
+else No import is possible.
+
+
+OOPs Principles:
+1. Encapsulation
+2. Abstraction
+3. Inheritance
+4. Polymorphism
+5. Classes and Objects
+
+1. Inheritance
+   - Mechanism where a new class is derived from an existing class.
+   - Promotes code reusability and establishes a relationship between classes.
+
+Parent Class (Super Class/Base Class):
+
+Child Class (Sub Class/Derived Class):
+
+Types:
+1. Single Inheritance
+   - A class inherits from one superclass.
+2. Multiple Inheritance
+   - A class can inherit from multiple classes (not supported in Java).
+   So, interfaces are used to achieve multiple inheritance in Java.
+3. Multilevel Inheritance
+   - A class inherits from a superclass, which is also a subclass of another superclass.
+4. Hierarchical Inheritance
+   - Multiple classes inherit from a single superclass.
+5. Hybrid Inheritance
+   - A combination of two or more types of inheritance.
+
+
+2. Encapsulation
+   - Wrapping data (attributes) and methods (behavior) into a single unit (class).
+   - Restricts direct access to some of the object's components, which can prevent the accidental modification of data.
+   - Achieved using access modifiers (private, public, protected).
+
+   - Example:
+       - private: Attributes are hidden from outside access.
+       - public: Methods are accessible from outside the class.
+
+3. Abstraction
+   - Hiding complex implementation details and showing only the essential features of the object.
+   - Achieved using abstract classes and interfaces.
+   - abstract class cannot be instantiated directly, but subclassed.
+   - abstract method can declare, but not implement, its behavior.
+
+
+4. Interface
+   - A reference type in Java, similar to a class, that can contain only constants, method signatures, default methods, static methods, and nested types.
+   - Interfaces cannot contain instance fields.
+   - Interfaces cannot be instantiated directly, but can be implemented by classes.
+   - A class can implement multiple interfaces, achieving multiple inheritance.
+   - keyword in Java: `interface`
+
+
+Project 1: ATM Simulation
+
+1. User Authentication
+   - Users can log in using their customer number and PIN.
+   - Invalid login attempts are handled gracefully.
+
+2. Account Management
+   - Users can view their account balance, withdraw funds, and deposit funds.
+   - Different account types (checking and savings) are supported.
+
+3. Input Validation
+   - All user inputs are validated to prevent errors and ensure data integrity.
+
+4. User Interface
+   - A simple text-based menu system guides users through their options.
+
+5. Security
+   - User credentials (customer number and PIN) are stored securely.
+   - Sensitive operations require re-authentication.
